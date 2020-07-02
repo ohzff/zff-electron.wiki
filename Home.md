@@ -33,3 +33,9 @@ LanGong Zff Game 蓝光撞FuFu游戏
 # Get start
 
 All version's help is on the right, you can click to visit them.
+
+## Windows?
+
+Of course, Zff-electron is support for Windows.
+
+Click Windows on right to visit them
